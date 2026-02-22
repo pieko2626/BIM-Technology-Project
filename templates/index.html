@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1 class = "main_title">Moja Przeglądarka BIM</h1>
+
+    <div id="container">
+        <a href="{{ url_for('home_page') }}" class="box">
+            Strona Główna
+        </a>
+
+        <a href="{{ url_for('import_page') }}" class="box">
+            Import IFC
+        </a>
+
+        <a href="{{ url_for('animations_page') }}" class="box">
+            Animacje
+        </a>
+    </div>
+{% endblock %}

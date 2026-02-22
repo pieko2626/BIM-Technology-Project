@@ -1,0 +1,167 @@
+/* --- USTAWIENIA OGÓLNE STRONY --- */
+body {
+    background-color: oldlace;
+    justify-content: top; 
+    text-align: center;
+    font-family: sans-serif; 
+    margin: 0;          
+    padding-top: 50px;  
+}
+
+/* --- GŁÓWNE MENU (Kafelki) --- */
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 200px;
+}
+
+.box {
+    background-color: darkolivegreen;
+    box-shadow: 0 0 8px rgba(0,0,0,0.5);
+    width: 400px;
+    height: 400px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    
+    font-size: 50px; 
+    
+    box-sizing: border-box;
+    padding: 20px;
+    
+    cursor: pointer; 
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    background-color: olive;
+}
+
+/* --- PRZYCISKI (np. Powrót) --- */
+.btn-back {
+    display: inline-block; 
+    margin-top: 30px;
+    margin-bottom: 30px; 
+    padding: 10px 20px;
+    background-color: olive;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 20px;
+    border: none;      
+}
+
+.btn-back:hover {
+    background-color: darkolivegreen; 
+}
+
+/* --- STRONA IMPORTU --- */
+.main_title {
+    margin-bottom: 50px;
+    color: #333;
+    font-size: 40px; /* Dopasowałem rozmiar */
+}
+
+#load {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;   
+}
+
+#load input {
+    background: white;
+    padding: 20px;
+    border: 2px dashed darkolivegreen;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    width: 300px;
+}
+
+/* --- PODGLĄD PLIKU (To szare okno z tekstem) --- */
+#file-content {
+    margin-top: 20px;
+    width: 60%;
+    height: 300px; 
+    overflow: auto;
+    background-color: grey;
+    color: black;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: monospace;
+    font-size: 14px;
+    text-align: left;
+    white-space: pre-wrap;
+    border: 1px solid black;
+    display: none;
+}
+
+/* Kontener otaczający całą sekcję konsoli (tytuł + edytor + przycisk) */
+.console-section {
+    width: 60%;          
+    margin: 40px auto;   
+    padding-top: 20px;
+    border-top: 2px solid #ccc; 
+    text-align: left;    
+}
+
+
+.console-container {
+    display: flex;       
+    gap: 20px;           
+    height: 400px;      
+}
+
+
+.console-editor, .console-output {
+    width: 50%;          
+    height: 100%;        
+    padding: 15px;
+    border-radius: 5px;
+    font-family: 'Consolas', 'Monaco', monospace; 
+    font-size: 14px;
+    resize: none;       
+    box-sizing: border-box; 
+}
+
+
+.console-editor {
+    background-color: #222; 
+    color: #f8f8f2;        
+    border: 1px solid #555;
+}
+
+.console-output {
+    background-color: #101010; 
+    color: #0f0;               
+    border: 1px solid #555;
+    overflow-y: auto;          
+}
+
+.btn-run {
+    margin-top: 15px;
+    padding: 12px 30px;
+    background-color: darkgreen; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%; 
+}
+
+.btn-run:hover {
+    background-color: green; 
+}
+

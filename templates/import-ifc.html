@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1 class="main_title">Wczytaj model IFC</h1>
+
+    <div id="load">
+        <input type="file" id="file-input" accept=".ifc">
+        <pre id="file-content"></pre>
+    </div>
+
+    <div class="console-section">
+        <h3 style="color: #333; margin-bottom: 10px;">Konsola Analizy (Python)</h3>
+        <p style="font-size: 14px; color: #555; margin-bottom: 10px;">
+            Obiekt modelu jest dostępny pod zmienną <code>model</code>.
+        </p>
+
+        <div class="console-container">
+            <textarea id="python-code" class="console-editor" spellcheck="false" placeholder="# Wpisz tutaj kod Pythona...
+# Przykład:
+walls = model.by_type('IfcWall')
+print(f'Liczba ścian w projekcie: {len(walls)}')
+for wall in walls:
+    print(f'- {wall.Name}')"></textarea>
+            
+            <div id="console-output" class="console-output">
+                Wynik pojawi się tutaj...
+            </div>
+        </div>
+
+        <button onclick="runPythonCode()" class="btn-run">
+            Uruchom Skrypt ▶
+        </button>
+    </div>
+
+    <a href="{{ url_for('home_page') }}" class="btn-back">Powrót do Menu</a>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+{% endblock %}
